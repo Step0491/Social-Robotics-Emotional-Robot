@@ -32,8 +32,8 @@ The system separates **symbolic decision-making** (Ontology + Knowledge Graph) f
 ├── public/
 │   └── avatar.glb                 # 3D rigged human avatar (66 morph targets)
 ├── docs/
-│   ├── project_proposal.pdf       # Title & Abstract proposal
-│   └── technical_documentation.pdf# Architecture & evaluation report
+│   ├── documentation.pdf          # Unified M.Sc. documentation (Stefano Colella, UniBA)
+│   └── presentation.pptx          # 6-slide presentation deck
 ├── src/
 │   ├── ontology.py                # Controlled vocabulary, constraints, visual profiles
 │   ├── knowledge_graph.py         # MultiDiGraph reasoning engine & episodic state
@@ -112,7 +112,7 @@ Measured across 20 graph scenarios (10 safe, 10 constrained) and 16 IT/EN free-t
 - **Free-Text Extraction Accuracy (fallback):** `100.0%` (`16/16`)
 - **Automated Unit Tests:** `25/25 passed`
 
-## Documentation
+## Documentation & Presentation
 
-- [`docs/project_proposal.pdf`](docs/project_proposal.pdf) — Title & Abstract proposal
-- [`docs/technical_documentation.pdf`](docs/technical_documentation.pdf) — M.Sc. Technical Report (Ontology, KG Scoring, 3D ARKit Engine, Deployment & Evaluation)
+- [`docs/documentation.pdf`](docs/documentation.pdf) — Unified M.Sc. Technical Documentation (Stefano Colella — Computer Science, UniBA)
+- [`docs/presentation.pptx`](docs/presentation.pptx) — 6-slide presentation deck with live 3D avatar showcase & evaluation metrics
